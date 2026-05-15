@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+data/raw/*
+data/normalized/*
+data/logs/*
+data/findings/*
+!data/raw/.gitkeep
+!data/normalized/.gitkeep
+!data/logs/.gitkeep
+!data/findings/.gitkeep
